@@ -22,7 +22,7 @@ Link to the [article](https://ieeexplore.ieee.org/abstract/document/11364344) an
 
 ### To run it
 ```shell script
-python STARK.py 
+python stark.py 
 ```
 
 
